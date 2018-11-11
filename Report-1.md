@@ -5,3 +5,5 @@
 
 ### Plan za sledecu nedelju:
 * Dalja implementacije kretanja
+
+![](https://github.com/MATF-RG18/RG109-shorka/blob/master/screenshots/report_1.png)
