@@ -1,4 +1,4 @@
-# Nedelja 1:
+# Nedelja 1: 5.11.2018. - 11.11.2018.
 
 * Postavljena podloga
 * Kretanje kamere kroz prostor
