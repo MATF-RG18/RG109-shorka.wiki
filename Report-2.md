@@ -1,4 +1,4 @@
-# Nedelja 2:
+# Nedelja 2: 12.11.2018. - 18.11.2018.
 * Poboljsano kretanje, pomeren kursor
 * Promene u materijalima i osvetljenju
 
