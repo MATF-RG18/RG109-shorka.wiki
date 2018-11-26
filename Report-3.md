@@ -7,3 +7,5 @@
 
 ### Plan za sledecu nedelju:
 * Kolizija sa podlogom, ubacivanje gravitacije, timer za globalno vreme, poboljsanje "pogleda" oko sebe.
+
+![screenshot gif](https://github.com/MATF-RG18/RG109-shorka/blob/master/screenshots/report_3.gif)
