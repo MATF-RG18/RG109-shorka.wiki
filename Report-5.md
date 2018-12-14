@@ -5,6 +5,6 @@
 * Ubacena mogucnost pucanja
 
 ### Plan za sledecu nedelju:
-* Kolizije, dodavanje mogucnosti ispaljivanja "rafala".
+* Kolizije, dodavanje mogucnosti ispaljivanja "rafala", dodavanje "glupog/ih" bota/ova.
 
 ![screenshot gif](https://github.com/MATF-RG18/RG109-shorka/blob/master/screenshots/report_5.gif)
